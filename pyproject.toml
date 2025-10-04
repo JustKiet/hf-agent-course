@@ -1,0 +1,28 @@
+[project]
+name = "agent-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=4.1.1",
+    "gradio[auth,oauth]>=5.49.0",
+    "hf-transfer>=0.1.9",
+    "huggingface-hub>=0.35.3",
+    "langchain>=0.3.27",
+    "langchain-docling>=1.1.0",
+    "langchain-experimental>=0.3.4",
+    "langchain-openai>=0.3.34",
+    "langchain-tavily>=0.2.11",
+    "langgraph>=0.6.8",
+    "openagentkit>=0.1.0a14",
+    "openai-agents>=0.3.3",
+    "youtube-transcript-api>=1.2.2",
+]
+
+[build-system]
+requires = ["setuptools>=65.5.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
